@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Học Sinh của Giáo Viên",
+  "description": "Ứng dụng Quản Lý Học Sinh của Giáo Viên tích hợp kết nối Database Lớp học trực tuyến từ Google Sheets, Trợ lý Kiến trúc sư EdTech AI, Gamification thi đua, Sơ đồ lớp tương tác và Báo cáo chuẩn Bộ GD&ĐT.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
